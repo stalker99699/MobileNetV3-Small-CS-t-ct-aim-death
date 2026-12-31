@@ -2,7 +2,8 @@
 веса кастомной MobileNetV3-Small для CS2 
 # КРОП
 - ![КРОП](crop/Dast2-16:9_01359_CT_2.png)
-
++![Aim Alive](crop/aim_alive.gif)
++![Aim Dead](crop/aim_dead.gif)
 моделе подаётся кроп(вырезка из кадра в КС с обьектом
 3 функции
 - определение T терариста CT спецназ
